@@ -20,5 +20,6 @@
     "titleBar.inactiveBackground": "#7157bc99",
     "titleBar.inactiveForeground": "#e7e7e799"
   },
-  "peacock.color": "#7157bc"
+  "peacock.color": "#7157bc",
+  "codium.codeCompletion.enable": false
 }

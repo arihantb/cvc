@@ -39,6 +39,14 @@ def get_output(f: str, inputs: List[str]) -> str:
         )
     )
 
+    def ff():
+        if True:
+            if True:
+                if True:
+                    if True:
+                        if True:
+                            return True
+
     sat = solver.checkSat()
 
     if sat.isSat():

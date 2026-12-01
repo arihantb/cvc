@@ -64,6 +64,7 @@ print(f"Loaded grammar with {len(sample_grammar)} terminals.")
 # --- 2. DATASET PREPARATION ---
 print("\n--- 2. Preparing Datasets ---")
 
+# Download words.txt if not already present
 if not os.path.exists("data/words.txt"):
     print("Downloading words.txt")
     os.makedirs("data", exist_ok=True)
@@ -86,6 +87,7 @@ if not os.path.exists("data/words.txt"):
 
     print(f"Download complete: {output_path}")
 
+# Generate programs and save to data/programs.txt if not already present
 if not os.path.exists("data/programs.txt"):
     print("Generating programs and saving to data/programs.txt")
     generate_programs(n=100000, out_file="data/programs.txt")
@@ -179,6 +181,7 @@ example_constraints = [
     ("another example", "example"),
 ]
 
+# Predict reduced grammar for new constraints
 terminals_to_remove = loaded_evaluator.predict_reduced_grammar(example_constraints)
 terminals_to_remove_str = list(map(lambda x: sample_grammar[x], terminals_to_remove))
 

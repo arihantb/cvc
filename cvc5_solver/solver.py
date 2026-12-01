@@ -1,5 +1,5 @@
-from cvc5.cvc5_python_base import Solver, Kind
 from typing import List, Tuple, Dict, Any
+from cvc5.cvc5_python_base import Solver, Kind
 
 
 class CVCSolver(Solver):

@@ -26,6 +26,5 @@ solver.solve()
 params, synthesized_function = solver.get_solution()
 end = time.time()
 
-print(
-    f"Solution: {str(synthesized_function) if synthesized_function else None}\nElapsed Time: {round(end - start, 2)}"
-)
+print(f"Solution: {str(synthesized_function) if synthesized_function else None}")
+print(f"Elapsed Time: {round(end - start, 2)}")
